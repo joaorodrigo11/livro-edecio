@@ -38,9 +38,9 @@ depurar e organizar código JavaScript.
 - [x] Variáveis e constantes
 - [x] Tipos de dados
 - [x] Operadores
-- [] Condicionais
-- [] Estruturas de repetição
-- [] Funções
+- [ ] Condicionais (em andamento — capítulo 4)
+- [ ] Estruturas de repetição
+- [ ] Funções
 - [ ] Arrays
 - [ ] Objetos
 - [ ] Métodos de arrays
